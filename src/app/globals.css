@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html, body {
+  background: #0a0a0a;
+  color: #f5f5f4;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: #e8b04b; color: #0a0a0a; }
+
+.container-x { @apply mx-auto max-w-6xl px-6 md:px-10; }
+.h-display { @apply font-display font-light tracking-tightest; }
+.small-caps { font-variant: all-small-caps; letter-spacing: 0.08em; }
